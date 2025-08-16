@@ -41,3 +41,6 @@
 
 #### 📋 Milestone 2.3: Camera Management System (Week 14-16)
 - 📋 [Issue #12](link): Camera Configuration & Monitoring - @backend-dev1 - Planned
+
+
+## 🔬 Research & Preparation
