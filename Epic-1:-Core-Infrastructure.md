@@ -1,4 +1,4 @@
-**File**: `Epic-1-Core-Dat-Infrastructure.md`
+**File**: `Epic-1-Core-Infrastructure.md`
 # Epic 1: Core Data Infrastructure 🏗️
 
 ## Epic Information
