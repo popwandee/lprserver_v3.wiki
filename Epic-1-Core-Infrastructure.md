@@ -1,4 +1,3 @@
-**File**: `Epic-1-Core-Infrastructure.md`
 # Epic 1: Core Data Infrastructure 🏗️
 
 ## Epic Information
